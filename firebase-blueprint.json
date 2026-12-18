@@ -1,0 +1,141 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user account metadata stored in private user document.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Authentication UID",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified user email address",
+          "maxLength": 200
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name",
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
+        }
+      },
+      "required": ["uid", "email", "displayName", "createdAt", "updatedAt"]
+    },
+    "ScheduleProject": {
+      "title": "ScheduleProject",
+      "description": "Full F4 printable school timetable project parsed from aSc Timetables XML with custom headers, breaks, teachers, subjects, and duty rosters.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the schedule owner",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "description": "Schedule workspace title",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "sourceFileName": {
+          "type": "string",
+          "description": "Original XML filename",
+          "maxLength": 160
+        },
+        "kopConfig": {
+          "type": "object",
+          "description": "School letterhead configuration with left Kabupaten logo and right School logo data URLs"
+        },
+        "principalConfig": {
+          "type": "object",
+          "description": "Signature date, city, principal name, and NIP"
+        },
+        "timeConfig": {
+          "type": "object",
+          "description": "Period timings and break slots for Regular days and Friday"
+        },
+        "subjects": {
+          "type": "array",
+          "description": "List of subjects with editable short codes and colors"
+        },
+        "teachers": {
+          "type": "array",
+          "description": "List of teachers with editable numeric/short codes and colors"
+        },
+        "classes": {
+          "type": "array",
+          "description": "List of classes/rombels"
+        },
+        "lessons": {
+          "type": "array",
+          "description": "List of lesson definitions mapping classes, subjects, and teachers"
+        },
+        "cards": {
+          "type": "array",
+          "description": "Timetable placement cards per day and period"
+        },
+        "piketList": {
+          "type": "array",
+          "description": "Daily duty teacher roster (Guru Piket)"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
+        }
+      },
+      "required": [
+        "ownerId",
+        "title",
+        "sourceFileName",
+        "kopConfig",
+        "principalConfig",
+        "timeConfig",
+        "subjects",
+        "teachers",
+        "classes",
+        "lessons",
+        "cards",
+        "piketList",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Private user profile documents restricted strictly to the authenticated owner."
+    },
+    "/schedules/{scheduleId}": {
+      "schema": {
+        "$ref": "#/entities/ScheduleProject"
+      },
+      "description": "User-owned F4 printable timetable projects."
+    }
+  }
+}

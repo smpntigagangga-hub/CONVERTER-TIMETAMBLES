@@ -1,0 +1,855 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<timetable ascttversion="2026.10.1" importtype="database" options="export:idprefix:%CHRID,import:idprefix:%TEMPID,groupstype1,decimalseparatordot,lessonsincludeclasseswithoutstudents,handlestudentsafterlessons" defaultexport="1" displayname="aSc Timetables 2012 XML" displaycountries="">
+   <periods options="canadd,export:silent" columns="period,name,short,starttime,endtime">
+      <period name="1" short="1" period="1" starttime="7:30" endtime="8:10"/>
+      <period name="2" short="2" period="2" starttime="8:10" endtime="8:50"/>
+      <period name="3" short="3" period="3" starttime="8:50" endtime="9:30"/>
+      <period name="4" short="4" period="4" starttime="9:30" endtime="10:10"/>
+      <period name="5" short="5" period="5" starttime="10:30" endtime="11:10"/>
+      <period name="6" short="6" period="6" starttime="11:10" endtime="11:50"/>
+      <period name="7" short="7" period="7" starttime="11:50" endtime="12:30"/>
+      <period name="8" short="8" period="8" starttime="12:30" endtime="13:10"/>
+   </periods>
+   <breaks options="canadd,export:silent" columns="break,name,short,starttime,endtime"/>
+   <daysdefs options="canadd,export:silent" columns="id,days,name,short">
+      <daysdef id="CE2D0EC443706B79" name="Any day" short="X" days="100000,010000,001000,000100,000010,000001"/>
+      <daysdef id="F189080F7CC1315A" name="Every day" short="E" days="111111"/>
+      <daysdef id="9659BA621C2C57B8" name="Senin" short="Se" days="100000"/>
+      <daysdef id="B0ED50266309CC81" name="Selasa" short="Se" days="010000"/>
+      <daysdef id="4C3B10E81DB061FE" name="Rabu" short="Ra" days="001000"/>
+      <daysdef id="19F242B981951A29" name="Kamis" short="Ka" days="000100"/>
+      <daysdef id="BF9EC397C6EC70E8" name="Jumat" short="Ju" days="000010"/>
+      <daysdef id="A7B2BC098B93F826" name="Sabtu" short="Sa" days="000001"/>
+   </daysdefs>
+   <weeksdefs options="canadd,export:silent" columns="id,weeks,name,short">
+      <weeksdef id="5EE78F608FD1555A" name="Seluruh pekan" short="Semua" weeks="1"/>
+   </weeksdefs>
+   <termsdefs options="canadd,export:silent" columns="id,terms,name,short">
+      <termsdef id="4D19893E11403FC8" name="Whole year" short="YR" terms="1"/>
+   </termsdefs>
+   <subjects options="canadd,export:silent" columns="id,name,short,partner_id">
+      <subject id="7A6E7DF05ED68435" name="PABP" short="A" partner_id=""/>
+      <subject id="BB3DC4A5AEE80A1F" name="PENDIDIKAN PANCASILA" short="B" partner_id=""/>
+      <subject id="D547E806455EDA95" name="BAHASA INDONESIA" short="C" partner_id=""/>
+      <subject id="219BA81894A03E47" name="MATEMATIKA" short="D" partner_id=""/>
+      <subject id="98B2FD33D7ADBB03" name="IPA" short="E" partner_id=""/>
+      <subject id="45F0C743A53E290B" name="IPS" short="F" partner_id=""/>
+      <subject id="0B2217B26D269387" name="BAHASA INGGRIS" short="G" partner_id=""/>
+      <subject id="A4457E9D93A01B81" name="SENI, BUDAYA, DAN PRAKARYA" short="H" partner_id=""/>
+      <subject id="E8EC308E4A9A276A" name="PJOK" short="I" partner_id=""/>
+      <subject id="B112278BC11AAA84" name="INFORMATIKA" short="J" partner_id=""/>
+      <subject id="73C3338A3FDDFF96" name="BIMBINGAN KONSELING" short="BK" partner_id=""/>
+   </subjects>
+   <teachers options="canadd,export:silent" columns="id,name,short,gender,color,email,mobile,partner_id,firstname,lastname">
+      <teacher id="59EC000EC29A43B8" firstname="" lastname="Zaenul Arifin, S.Pd." name="Zaenul Arifin, S.Pd." short="2" gender="M" color="#FF0000" email="" mobile="" partner_id=""/>
+      <teacher id="8EF5685C78CDBF42" firstname="" lastname="Achmad Syafi'i, S.Pd" name="Achmad Syafi'i, S.Pd" short="3" gender="M" color="#0000FF" email="" mobile="" partner_id=""/>
+      <teacher id="D4231311BFEC6ACF" firstname="" lastname="Baeti, S.Pd" name="Baeti, S.Pd" short="4" gender="M" color="#FFFF66" email="" mobile="" partner_id=""/>
+      <teacher id="15C8261E2A1B553D" firstname="" lastname="Hj. Nurazizah, S.Pd.I" name="Hj. Nurazizah, S.Pd.I" short="5" gender="F" color="#FF6666" email="" mobile="" partner_id=""/>
+      <teacher id="18AA60344435B735" firstname="" lastname="Ariadi, S.Ag" name="Ariadi, S.Ag" short="6" gender="M" color="#FFCC66" email="" mobile="" partner_id=""/>
+      <teacher id="EA983911935CDB3C" firstname="" lastname="Baiq Chaflatunnazirah, S.Pd.I" name="Baiq Chaflatunnazirah, S.Pd.I" short="7" gender="F" color="#FF8000" email="" mobile="" partner_id=""/>
+      <teacher id="187FE6E8D559B83E" firstname="" lastname="Nely Hernawati, S. Pd.I" name="Nely Hernawati, S. Pd.I" short="8" gender="F" color="#66FFFF" email="" mobile="" partner_id=""/>
+      <teacher id="71489BB9C3072866" firstname="" lastname="Baiq Mariyani, S.Pd" name="Baiq Mariyani, S.Pd" short="9" gender="F" color="#009933" email="" mobile="" partner_id=""/>
+      <teacher id="7EF928A4DA18752A" firstname="" lastname="Indra Wijaya Kusuma, S,Pd." name="Indra Wijaya Kusuma, S,Pd." short="10" gender="M" color="#669900" email="" mobile="" partner_id=""/>
+      <teacher id="E5AE8EBBB8FE8AFC" firstname="" lastname="Ida Ayu Candra Dewi, S.Pd." name="Ida Ayu Candra Dewi, S.Pd." short="11" gender="F" color="#FFCCFF" email="" mobile="" partner_id=""/>
+      <teacher id="050AC11370C1133D" firstname="" lastname="Marini Rahmatul P, S.Pd" name="Marini Rahmatul P, S.Pd" short="12" gender="F" color="#00FF00" email="" mobile="" partner_id=""/>
+      <teacher id="D07F2934415D6AAC" firstname="" lastname="Ni Komang Sadiani, S.Pd" name="Ni Komang Sadiani, S.Pd" short="13" gender="F" color="#DDFF97" email="" mobile="" partner_id=""/>
+      <teacher id="617E9D1EBDFF8EA9" firstname="" lastname="Hurniati, S.Pd" name="Hurniati, S.Pd" short="14" gender="F" color="#993333" email="" mobile="" partner_id=""/>
+      <teacher id="2E42E2702749CF73" firstname="" lastname="Kernanto, S.Pd" name="Kernanto, S.Pd" short="15" gender="F" color="#FFFFCC" email="" mobile="" partner_id=""/>
+      <teacher id="6ABF86B71537B2D5" firstname="" lastname="Zulkipli, S.Pd." name="Zulkipli, S.Pd." short="16" gender="F" color="#CC00CC" email="" mobile="" partner_id=""/>
+      <teacher id="D5F7F44BBB7F101A" firstname="" lastname="Zaenal Arifin, S.Pd." name="Zaenal Arifin, S.Pd." short="17" gender="F" color="#FFFFFF" email="" mobile="" partner_id=""/>
+      <teacher id="69818D0C508C0391" firstname="" lastname="Aliful Nur Intansari, S.Pd." name="Aliful Nur Intansari, S.Pd." short="18" gender="F" color="#00CC00" email="" mobile="" partner_id=""/>
+      <teacher id="47F594D3A86C309F" firstname="" lastname="Karni, S.Pd." name="Karni, S.Pd." short="19" gender="F" color="#808080" email="" mobile="" partner_id=""/>
+      <teacher id="874783E8A580EA01" firstname="" lastname="Suntari, S.Pd" name="Suntari, S.Pd" short="20" gender="F" color="#6666FF" email="" mobile="" partner_id=""/>
+      <teacher id="AE1DEBE20E120015" firstname="" lastname="Madiono, S.Pd" name="Madiono, S.Pd" short="21" gender="M" color="#66FF66" email="" mobile="" partner_id=""/>
+      <teacher id="E21513CEB61FB352" firstname="" lastname="Ni Nyoman Asthi Y, S.Pd.H" name="Ni Nyoman Asthi Y, S.Pd.H" short="22" gender="F" color="#CCFFFF" email="" mobile="" partner_id=""/>
+      <teacher id="35F6E5761C71BA00" firstname="" lastname="Ulfia Rahmatin, S.Pd" name="Ulfia Rahmatin, S.Pd" short="23" gender="F" color="#33CC33" email="" mobile="" partner_id=""/>
+      <teacher id="49F90760D52B11AF" firstname="" lastname="Ardianto, S.Pd" name="Ardianto, S.Pd" short="24" gender="M" color="#99FF66" email="" mobile="" partner_id=""/>
+      <teacher id="FB4D148144319B1B" firstname="" lastname="Andrini, S.Pd." name="Andrini, S.Pd." short="25" gender="F" color="#3333FF" email="" mobile="" partner_id=""/>
+      <teacher id="DB76436E9F532B52" firstname="" lastname="Siti Wulan Dari, S.Pd." name="Siti Wulan Dari, S.Pd." short="26" gender="F" color="#FF3300" email="" mobile="" partner_id=""/>
+      <teacher id="7F9453B4B440AE78" firstname="" lastname="Saputra Hidayat, S.Pd." name="Saputra Hidayat, S.Pd." short="27" gender="F" color="#3399FF" email="" mobile="" partner_id=""/>
+      <teacher id="7E51672DBED4A14B" firstname="" lastname="Ages Sarada Sati, S.Kom." name="Ages Sarada Sati, S.Kom." short="28" gender="F" color="#00CCFF" email="" mobile="" partner_id=""/>
+      <teacher id="5ACC3C408643253B" firstname="" lastname="Dedi Iskandar" name="Dedi Iskandar" short="29" gender="F" color="#FFFF00" email="" mobile="" partner_id=""/>
+   </teachers>
+   <buildings options="canadd,export:silent" columns="id,name,partner_id"/>
+   <classrooms options="canadd,export:silent" columns="id,name,short,capacity,buildingid,partner_id"/>
+   <grades options="canadd,export:silent" columns="grade,name,short">
+      <grade name="Grade 1" short="G 1" grade="1"/>
+      <grade name="Grade 2" short="G 2" grade="2"/>
+      <grade name="Grade 3" short="G 3" grade="3"/>
+      <grade name="Grade 4" short="G 4" grade="4"/>
+      <grade name="Grade 5" short="G 5" grade="5"/>
+      <grade name="Grade 6" short="G 6" grade="6"/>
+      <grade name="Grade 7" short="G 7" grade="7"/>
+      <grade name="Grade 8" short="G 8" grade="8"/>
+      <grade name="Grade 9" short="G 9" grade="9"/>
+      <grade name="Grade 10" short="G 10" grade="10"/>
+      <grade name="Grade 11" short="G 11" grade="11"/>
+      <grade name="Grade 12" short="G 12" grade="12"/>
+      <grade name="Grade 13" short="G 13" grade="13"/>
+      <grade name="Grade 14" short="G 14" grade="14"/>
+      <grade name="Grade 15" short="G 15" grade="15"/>
+      <grade name="Grade 16" short="G 16" grade="16"/>
+      <grade name="Grade 17" short="G 17" grade="17"/>
+      <grade name="Grade 18" short="G 18" grade="18"/>
+      <grade name="Grade 19" short="G 19" grade="19"/>
+      <grade name="Grade 20" short="G 20" grade="20"/>
+   </grades>
+   <classes options="canadd,export:silent" columns="id,name,short,classroomids,teacherid,grade,partner_id">
+      <class id="5602E4C6A516617C" name="VII.1" short="VII.1" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="7F037240B8863DEA" name="VII.2" short="VII.2" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="0875E18DD8D2F900" name="VII.3" short="VII.3" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="83948EF1164221C6" name="VII.4" short="VII.4" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="2FD6318BB971060E" name="VII.5" short="VII.5" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="34017BAA0BC56CB1" name="VIII.1" short="VIII.1" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="E8568FB3556E5C0F" name="VIII.2" short="VIII.2" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="66AA364C9B370637" name="VIII.3" short="VIII.3" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="1AC5289FF9573D91" name="VIII.4" short="VIII.4" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="8BD58F9A7EB9F30C" name="IX.1" short="IX.1" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="337DCD95DAA92941" name="IX.2" short="IX.2" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="571ED5F8418A3D11" name="IX.3" short="IX.3" teacherid="" classroomids="" grade="" partner_id=""/>
+      <class id="FD301C6C56B6421C" name="IX.4" short="IX.4" teacherid="" classroomids="" grade="" partner_id=""/>
+   </classes>
+   <groups options="canadd,export:silent" columns="id,classid,name,entireclass,divisiontag,studentcount,studentids">
+      <group id="1D9860478094642D" name="Seluruh siswa" classid="5602E4C6A516617C" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="C6C59E168CB77FB1" name="Grup 1" classid="5602E4C6A516617C" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="8BFC4CD24A924062" name="Grup 2" classid="5602E4C6A516617C" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="E85E7152A9C303E1" name="Grup Laki-laki 1" classid="5602E4C6A516617C" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="11DFCE3EB8FA91A7" name="Perempuan" classid="5602E4C6A516617C" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="3A6526BE4EDEF772" name="Seluruh siswa" classid="7F037240B8863DEA" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="947C3C2EE2C5E93F" name="Grup 1" classid="7F037240B8863DEA" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="7B3C26207B5F31F8" name="Grup 2" classid="7F037240B8863DEA" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="E25222211D2A7C1B" name="Grup Laki-laki 1" classid="7F037240B8863DEA" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="93DF201AA3858199" name="Perempuan" classid="7F037240B8863DEA" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="0C63C57101BC56F0" name="Seluruh siswa" classid="0875E18DD8D2F900" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="FB8F591A133D0B63" name="Grup 1" classid="0875E18DD8D2F900" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="4AF8CB8D2CF368D9" name="Grup 2" classid="0875E18DD8D2F900" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="B716946B3D2CEA0B" name="Grup Laki-laki 1" classid="0875E18DD8D2F900" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="C6CEC055EBE2B381" name="Perempuan" classid="0875E18DD8D2F900" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="895CE0B8B417182B" name="Seluruh siswa" classid="83948EF1164221C6" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="154D42C0B3CD9F27" name="Grup 1" classid="83948EF1164221C6" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="B2B0B925DB3039BA" name="Grup 2" classid="83948EF1164221C6" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="8666D4580DC61B38" name="Grup Laki-laki 1" classid="83948EF1164221C6" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="F9C7E4CDC790A6B4" name="Perempuan" classid="83948EF1164221C6" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="D40075C314C758FC" name="Seluruh siswa" classid="2FD6318BB971060E" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="08105986052F08E4" name="Grup 1" classid="2FD6318BB971060E" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="7381F23D1C542D51" name="Grup 2" classid="2FD6318BB971060E" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="B6BF5DA3200D7F5A" name="Grup Laki-laki 1" classid="2FD6318BB971060E" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="6CBC529DF293BB04" name="Perempuan" classid="2FD6318BB971060E" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="0AA0D0F9FC75EF30" name="Seluruh siswa" classid="34017BAA0BC56CB1" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="19EA04A13DF905E2" name="Grup 1" classid="34017BAA0BC56CB1" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="E0364810CC0C2FF0" name="Grup 2" classid="34017BAA0BC56CB1" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="49267C7A3F6443FF" name="Grup Laki-laki 1" classid="34017BAA0BC56CB1" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="13B39D9562F59A65" name="Perempuan" classid="34017BAA0BC56CB1" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="52AB24FFCE6737E4" name="Seluruh siswa" classid="E8568FB3556E5C0F" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="EA4CA7338154A16C" name="Grup 1" classid="E8568FB3556E5C0F" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="2941FECB87C37A4E" name="Grup 2" classid="E8568FB3556E5C0F" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="6A9BF431DFA79DCF" name="Grup Laki-laki 1" classid="E8568FB3556E5C0F" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="BACBBCB41A47890E" name="Perempuan" classid="E8568FB3556E5C0F" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="48C2C0EC42110C65" name="Seluruh siswa" classid="66AA364C9B370637" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="F130533B77BA6FFC" name="Grup 1" classid="66AA364C9B370637" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="B970FD7FEFD2E383" name="Grup 2" classid="66AA364C9B370637" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="9E37DA867868138A" name="Grup Laki-laki 1" classid="66AA364C9B370637" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="0BF86ED52298814A" name="Perempuan" classid="66AA364C9B370637" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="2E10A13D642C7265" name="Seluruh siswa" classid="1AC5289FF9573D91" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="15E9D1C3F4946824" name="Grup 1" classid="1AC5289FF9573D91" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="EEDED2DE2BCA8E95" name="Grup 2" classid="1AC5289FF9573D91" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="301F14D19EB3E02E" name="Grup Laki-laki 1" classid="1AC5289FF9573D91" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="8DA4354A6F801839" name="Perempuan" classid="1AC5289FF9573D91" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="3E752D220A06D311" name="Seluruh siswa" classid="8BD58F9A7EB9F30C" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="F8225CB55B34090F" name="Grup 1" classid="8BD58F9A7EB9F30C" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="CD5CBFDB15A72668" name="Grup 2" classid="8BD58F9A7EB9F30C" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="036BB7468F6092E2" name="Grup Laki-laki 1" classid="8BD58F9A7EB9F30C" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="A31C59C93FA0AB1F" name="Perempuan" classid="8BD58F9A7EB9F30C" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="BF5D5D5F1FF315CB" name="Seluruh siswa" classid="337DCD95DAA92941" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="5D3AA1F72EFDDC50" name="Grup 1" classid="337DCD95DAA92941" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="5D4E07DE71A1B08A" name="Grup 2" classid="337DCD95DAA92941" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="294CD78CDB3F1841" name="Grup Laki-laki 1" classid="337DCD95DAA92941" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="79A696260835295A" name="Perempuan" classid="337DCD95DAA92941" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="17D62C098C3F9758" name="Seluruh siswa" classid="571ED5F8418A3D11" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="DEAFAD90AF935042" name="Grup 1" classid="571ED5F8418A3D11" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="D89F31506C8AF37E" name="Grup 2" classid="571ED5F8418A3D11" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="0B19D39B473B38EB" name="Grup Laki-laki 1" classid="571ED5F8418A3D11" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="88A53952F5C340FA" name="Perempuan" classid="571ED5F8418A3D11" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="A4ABD3A9C1ACEA42" name="Seluruh siswa" classid="FD301C6C56B6421C" studentids="" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="782BB117FF47953F" name="Grup 1" classid="FD301C6C56B6421C" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="D28D9D8E28A7B5C8" name="Grup 2" classid="FD301C6C56B6421C" studentids="" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="C875E06000B3024E" name="Grup Laki-laki 1" classid="FD301C6C56B6421C" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="65F3BB98FC76C199" name="Perempuan" classid="FD301C6C56B6421C" studentids="" entireclass="0" divisiontag="2" studentcount=""/>
+   </groups>
+   <students options="canadd,export:silent" columns="id,classid,name,number,email,mobile,partner_id,firstname,lastname"/>
+   <studentsubjects options="canadd,export:silent" columns="studentid,subjectid,seminargroup,importance,alternatefor"/>
+   <lessons options="canadd,export:silent" columns="id,subjectid,classids,groupids,teacherids,classroomids,periodspercard,periodsperweek,daysdefid,weeksdefid,termsdefid,seminargroup,capacity,partner_id">
+      <lesson id="2C770ED9C5D66047" classids="571ED5F8418A3D11,FD301C6C56B6421C" subjectid="E8EC308E4A9A276A" periodspercard="3" periodsperweek="3.0" teacherids="59EC000EC29A43B8" classroomids="" groupids="17D62C098C3F9758,A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E55D4283978AED09" classids="5602E4C6A516617C" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="8EF5685C78CDBF42" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="DE5CBD97B902379C" classids="7F037240B8863DEA" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="8EF5685C78CDBF42" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="A52D8A79DA4CA6FA" classids="0875E18DD8D2F900" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="8EF5685C78CDBF42" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="C2C39C4ED8288554" classids="83948EF1164221C6" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="8EF5685C78CDBF42" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="8CCA77F4A6446A34" classids="2FD6318BB971060E" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="8EF5685C78CDBF42" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="B29567538D57F0EB" classids="34017BAA0BC56CB1" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="8EF5685C78CDBF42" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="4BB6B4A1255838C7" classids="E8568FB3556E5C0F" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="8EF5685C78CDBF42" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EE131B6F8FCDF79A" classids="66AA364C9B370637" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="617E9D1EBDFF8EA9" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="8742CE00E4D8E2DA" classids="1AC5289FF9573D91" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="617E9D1EBDFF8EA9" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="19042F1801AA3D19" classids="8BD58F9A7EB9F30C" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="617E9D1EBDFF8EA9" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="8931BF1460CAE6FF" classids="337DCD95DAA92941" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="617E9D1EBDFF8EA9" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="48D25118F902E69F" classids="571ED5F8418A3D11" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="617E9D1EBDFF8EA9" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="79D033A0EF37C0D9" classids="FD301C6C56B6421C" subjectid="45F0C743A53E290B" periodspercard="2" periodsperweek="4.0" teacherids="617E9D1EBDFF8EA9" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="78CC37281647A8E8" classids="337DCD95DAA92941" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="D4231311BFEC6ACF" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="10A5C866146DECD3" classids="571ED5F8418A3D11" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="D4231311BFEC6ACF" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E7CF28F6EF25AAB4" classids="FD301C6C56B6421C" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="D4231311BFEC6ACF" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="46C2725B18E912FF" classids="5602E4C6A516617C" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="69818D0C508C0391" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="C618ACD5E70BB1EB" classids="7F037240B8863DEA" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="69818D0C508C0391" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="B7AE13479CAA803D" classids="0875E18DD8D2F900" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="69818D0C508C0391" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="1BD3C16E0CFD1032" classids="83948EF1164221C6" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="69818D0C508C0391" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="651E61AFBB22FD92" classids="34017BAA0BC56CB1" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="69818D0C508C0391" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="6DA855B44E5AC8AE" classids="E8568FB3556E5C0F" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="69818D0C508C0391" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="359662E0430A03D3" classids="66AA364C9B370637" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="AE1DEBE20E120015" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="75D45C33D06C91DD" classids="1AC5289FF9573D91" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="AE1DEBE20E120015" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EA204F490C1A1138" classids="8BD58F9A7EB9F30C" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="AE1DEBE20E120015" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="60C5BB9A203C1CAC" classids="2FD6318BB971060E" subjectid="0B2217B26D269387" periodspercard="2" periodsperweek="4.0" teacherids="35F6E5761C71BA00" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="433ED5A1CEC484E6" classids="8BD58F9A7EB9F30C" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="187FE6E8D559B83E,18AA60344435B735,E21513CEB61FB352" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="FDE32D97DF8F9B5E" classids="337DCD95DAA92941" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="187FE6E8D559B83E,18AA60344435B735,E21513CEB61FB352" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="6CCFFF8DAA13B4B0" classids="571ED5F8418A3D11" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="187FE6E8D559B83E,18AA60344435B735,E21513CEB61FB352" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="10028C56229FF495" classids="FD301C6C56B6421C" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="187FE6E8D559B83E,18AA60344435B735,E21513CEB61FB352" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="899884784EDE61D2" classids="66AA364C9B370637" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="EA983911935CDB3C" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="5FEF8647BA699032" classids="1AC5289FF9573D91" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="EA983911935CDB3C" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="7883230CEDEF0D51" classids="8BD58F9A7EB9F30C" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="EA983911935CDB3C" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="450E1AEAAF998B98" classids="337DCD95DAA92941" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="EA983911935CDB3C" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="1359C59D47E4776E" classids="571ED5F8418A3D11" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="EA983911935CDB3C" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="BF576909C22D1C57" classids="FD301C6C56B6421C" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="EA983911935CDB3C" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="4009D098DE256AF2" classids="66AA364C9B370637" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="EA983911935CDB3C" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="29B9AF0FB138DCCC" classids="1AC5289FF9573D91" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="EA983911935CDB3C" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="2FF2B62A9E47609D" classids="8BD58F9A7EB9F30C" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="EA983911935CDB3C" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="5FC67E8BDFC1BAEA" classids="337DCD95DAA92941" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="EA983911935CDB3C" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EDE61D6D21D5C5FA" classids="571ED5F8418A3D11" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="EA983911935CDB3C" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="59EA2095B58E394E" classids="FD301C6C56B6421C" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="EA983911935CDB3C" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="C06B401DAEC94D8A" classids="5602E4C6A516617C" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="71489BB9C3072866" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E4293D2C349DA141" classids="7F037240B8863DEA" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="71489BB9C3072866" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="AFD46016BDF64DCC" classids="0875E18DD8D2F900" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="71489BB9C3072866" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="254B27950DDAD735" classids="83948EF1164221C6" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="71489BB9C3072866" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="273402C452A13FC7" classids="2FD6318BB971060E" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="71489BB9C3072866" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="4FA5E1DB8DD6B155" classids="34017BAA0BC56CB1" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="71489BB9C3072866" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EDA6A5F337018768" classids="5602E4C6A516617C" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="71489BB9C3072866" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="B84E0216158A5AA9" classids="7F037240B8863DEA" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="71489BB9C3072866" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="CBE594499B4FDA8D" classids="0875E18DD8D2F900" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="71489BB9C3072866" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="6B698242963935F1" classids="83948EF1164221C6" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="71489BB9C3072866" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="3CBE07AEBCA68CE8" classids="2FD6318BB971060E" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="71489BB9C3072866" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="CA72B8D19311DF2A" classids="34017BAA0BC56CB1" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="71489BB9C3072866" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="0B8B94747610608C" classids="8BD58F9A7EB9F30C" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="7EF928A4DA18752A" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="56BC988711B2A088" classids="571ED5F8418A3D11" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="7EF928A4DA18752A" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="CFE37F5D31B03C01" classids="34017BAA0BC56CB1" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="2E42E2702749CF73" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="070D1C0E58CD9671" classids="E8568FB3556E5C0F" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="2E42E2702749CF73" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="A6EEB66F0EC7EB8B" classids="66AA364C9B370637" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="2E42E2702749CF73" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="DEB5C37D4797675D" classids="1AC5289FF9573D91" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="2E42E2702749CF73" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="3F72BC07A8E7B369" classids="0875E18DD8D2F900" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="874783E8A580EA01" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="59BC82187D38C671" classids="83948EF1164221C6" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="874783E8A580EA01" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="863E29C456785E48" classids="2FD6318BB971060E" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="874783E8A580EA01" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="D5E97F3A43677AC9" classids="FD301C6C56B6421C" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="874783E8A580EA01" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="7075D22928D7910F" classids="5602E4C6A516617C" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="5ACC3C408643253B" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="039C4A26B94B8E38" classids="7F037240B8863DEA" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="5ACC3C408643253B" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="DF8110A6C88A462F" classids="1AC5289FF9573D91" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="7333BA4A918BA1DB" classids="8BD58F9A7EB9F30C" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="F051377AF3932913" classids="337DCD95DAA92941" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E5B34CAEE366DC7F" classids="571ED5F8418A3D11" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="36A7B8D55614D2BE" classids="FD301C6C56B6421C" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="DD525676239B93E8" classids="1AC5289FF9573D91" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="B195F99C88B5B287" classids="8BD58F9A7EB9F30C" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="61ED15EBA7AC5D07" classids="337DCD95DAA92941" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="CB9D2611CFB2388E" classids="571ED5F8418A3D11" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="D0E1F726D1A958E0" classids="FD301C6C56B6421C" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D07F2934415D6AAC" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EDAA4FF399B4F2B8" classids="83948EF1164221C6" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="3C66C6AF8CF29EE6" classids="2FD6318BB971060E" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EAF0D09DF92B515C" classids="34017BAA0BC56CB1" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="D5F1CAA7AC027D7E" classids="E8568FB3556E5C0F" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="47B3D69CAD538502" classids="83948EF1164221C6" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="9AC94A76B4A2DD19" classids="2FD6318BB971060E" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E5CB63B1E730AF5E" classids="34017BAA0BC56CB1" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="A99811E41C19F859" classids="E8568FB3556E5C0F" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="7D723483F701D9A7" classids="5602E4C6A516617C" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="49F90760D52B11AF" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="52C80F51014D6924" classids="5602E4C6A516617C" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="49F90760D52B11AF" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="D63DCB19425AD2BD" classids="2FD6318BB971060E" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="2B0517AFA2D18DAF" classids="34017BAA0BC56CB1" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="A5D31F37418758E6" classids="E8568FB3556E5C0F" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="6F9B99F3B1FDB180" classids="66AA364C9B370637" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="581E226694F53D0C" classids="1AC5289FF9573D91" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="4D0F76750D2B9945" classids="8BD58F9A7EB9F30C" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="55D847FC8F19DF23" classids="337DCD95DAA92941" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="FCC8BC9C24A72B86" classids="571ED5F8418A3D11" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="53484B15CED19559" classids="FD301C6C56B6421C" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="47F594D3A86C309F" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E028EED385F861E9" classids="5602E4C6A516617C" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="35F6E5761C71BA00" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="65BBC0AC3D78BA5A" classids="7F037240B8863DEA" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="35F6E5761C71BA00" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="5E6BF0511A11EF06" classids="0875E18DD8D2F900" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="35F6E5761C71BA00" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="1B3F9FBA3AA79A40" classids="E8568FB3556E5C0F" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="E5AE8EBBB8FE8AFC" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="433889442729FF81" classids="66AA364C9B370637" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="E5AE8EBBB8FE8AFC" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="971138BD977A04E1" classids="1AC5289FF9573D91" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="E5AE8EBBB8FE8AFC" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="AB61EBC3CADB2B94" classids="8BD58F9A7EB9F30C" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="E5AE8EBBB8FE8AFC" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="478022E3AFB38CAF" classids="337DCD95DAA92941" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="E5AE8EBBB8FE8AFC" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="4E682882E6ED6E14" classids="571ED5F8418A3D11" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="E5AE8EBBB8FE8AFC" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="AE29259924B2C8A9" classids="FD301C6C56B6421C" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="E5AE8EBBB8FE8AFC" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E83F024B866F432A" classids="5602E4C6A516617C" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="DB76436E9F532B52" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="7D592F0C9AFBF5A4" classids="7F037240B8863DEA" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="DB76436E9F532B52" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="92F854D63A11E06D" classids="0875E18DD8D2F900" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="DB76436E9F532B52" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="A3C5418D645D7FA7" classids="83948EF1164221C6" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="DB76436E9F532B52" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="DF487E92544FBBF6" classids="2FD6318BB971060E" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="DB76436E9F532B52" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="F74FD06FCC81E583" classids="34017BAA0BC56CB1" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="49F90760D52B11AF" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="6F9087FB2477495E" classids="E8568FB3556E5C0F" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="49F90760D52B11AF" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="3FFD9E27DE0DAE7F" classids="66AA364C9B370637" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="49F90760D52B11AF" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="2805179589519FED" classids="1AC5289FF9573D91" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="49F90760D52B11AF" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E7DD438C661AB459" classids="571ED5F8418A3D11" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="7472125D936C0AEE" classids="FD301C6C56B6421C" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="BDCCB8CC89DBDBA4" classids="E8568FB3556E5C0F" subjectid="98B2FD33D7ADBB03" periodspercard="2" periodsperweek="2.0" teacherids="71489BB9C3072866" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="8275AF44B4D47017" classids="E8568FB3556E5C0F" subjectid="98B2FD33D7ADBB03" periodspercard="3" periodsperweek="3.0" teacherids="71489BB9C3072866" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E4FB3690B0AF5370" classids="E8568FB3556E5C0F" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="187FE6E8D559B83E,18AA60344435B735,E21513CEB61FB352" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="7A6EFBE2A46BD4E1" classids="66AA364C9B370637" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="187FE6E8D559B83E,18AA60344435B735,E21513CEB61FB352" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EA6E9E646BF4CAED" classids="1AC5289FF9573D91" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="187FE6E8D559B83E,18AA60344435B735,E21513CEB61FB352" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="2EB55398573DE2A0" classids="5602E4C6A516617C" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="15C8261E2A1B553D,E21513CEB61FB352,FB4D148144319B1B" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="61F480C434294D3B" classids="7F037240B8863DEA" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="15C8261E2A1B553D,E21513CEB61FB352,FB4D148144319B1B" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E08A9E82C7EC98C0" classids="0875E18DD8D2F900" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="15C8261E2A1B553D,FB4D148144319B1B" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="A823392BB284CF5A" classids="2FD6318BB971060E" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="15C8261E2A1B553D,FB4D148144319B1B" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="44D7411DB15EC166" classids="83948EF1164221C6" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="15C8261E2A1B553D,FB4D148144319B1B" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="677CC1ABC9E389BC" classids="5602E4C6A516617C" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="050AC11370C1133D" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="3A639235EA8B3B73" classids="7F037240B8863DEA" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="050AC11370C1133D" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="0E0BB4425C4900B0" classids="0875E18DD8D2F900" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="050AC11370C1133D" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="56F2903F555FE4F0" classids="83948EF1164221C6" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="050AC11370C1133D" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="F28B0F9C5B765079" classids="2FD6318BB971060E" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="050AC11370C1133D" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="970D1838198A8559" classids="34017BAA0BC56CB1" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="050AC11370C1133D" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="50C462F261C5BA60" classids="E8568FB3556E5C0F" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="6ABF86B71537B2D5" classroomids="" groupids="52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="1F8C09E43504611E" classids="66AA364C9B370637" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="6ABF86B71537B2D5" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="98F7C8BD5C962B2A" classids="1AC5289FF9573D91" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="6ABF86B71537B2D5" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="0F9739BB7D71672D" classids="8BD58F9A7EB9F30C" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="6ABF86B71537B2D5" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E4439E945E08F307" classids="337DCD95DAA92941" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="6ABF86B71537B2D5" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="4157210714B21EFC" classids="571ED5F8418A3D11" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="6ABF86B71537B2D5" classroomids="" groupids="17D62C098C3F9758" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="FA7DD0AADC22C08E" classids="FD301C6C56B6421C" subjectid="73C3338A3FDDFF96" periodspercard="1" periodsperweek="1.0" teacherids="6ABF86B71537B2D5" classroomids="" groupids="A4ABD3A9C1ACEA42" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="DFA5A3DBF03C3D5B" classids="83948EF1164221C6" subjectid="A4457E9D93A01B81" periodspercard="3" periodsperweek="3.0" teacherids="35F6E5761C71BA00" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="34C02DD017A99844" classids="337DCD95DAA92941" subjectid="D547E806455EDA95" periodspercard="3" periodsperweek="6.0" teacherids="7EF928A4DA18752A" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="257D6FE0BA9CDE98" classids="8BD58F9A7EB9F30C,337DCD95DAA92941" subjectid="E8EC308E4A9A276A" periodspercard="3" periodsperweek="3.0" teacherids="59EC000EC29A43B8" classroomids="" groupids="3E752D220A06D311,BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="AC56BF6706880404" classids="5602E4C6A516617C,7F037240B8863DEA" subjectid="E8EC308E4A9A276A" periodspercard="3" periodsperweek="3.0" teacherids="7F9453B4B440AE78" classroomids="" groupids="1D9860478094642D,3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E944387950EB5A1D" classids="1AC5289FF9573D91" subjectid="E8EC308E4A9A276A" periodspercard="3" periodsperweek="3.0" teacherids="59EC000EC29A43B8" classroomids="" groupids="2E10A13D642C7265" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="035635F777126A28" classids="0875E18DD8D2F900,83948EF1164221C6" subjectid="E8EC308E4A9A276A" periodspercard="3" periodsperweek="3.0" teacherids="7F9453B4B440AE78" classroomids="" groupids="0C63C57101BC56F0,895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="8770C7BF0698205C" classids="2FD6318BB971060E" subjectid="E8EC308E4A9A276A" periodspercard="3" periodsperweek="3.0" teacherids="7F9453B4B440AE78" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="828C0ACC02DAA0F9" classids="34017BAA0BC56CB1,E8568FB3556E5C0F" subjectid="E8EC308E4A9A276A" periodspercard="3" periodsperweek="3.0" teacherids="7F9453B4B440AE78" classroomids="" groupids="0AA0D0F9FC75EF30,52AB24FFCE6737E4" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EB540CE385A22A9B" classids="66AA364C9B370637" subjectid="E8EC308E4A9A276A" periodspercard="3" periodsperweek="3.0" teacherids="7F9453B4B440AE78" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="EE28DF77CA21B46B" classids="34017BAA0BC56CB1" subjectid="7A6E7DF05ED68435" periodspercard="3" periodsperweek="3.0" teacherids="FB4D148144319B1B,187FE6E8D559B83E,E21513CEB61FB352" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="318ACB82E25934AA" classids="34017BAA0BC56CB1" subjectid="BB3DC4A5AEE80A1F" periodspercard="3" periodsperweek="3.0" teacherids="DB76436E9F532B52" classroomids="" groupids="0AA0D0F9FC75EF30" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="84595F6FF1C67810" classids="66AA364C9B370637" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="5E4D68DDB509A8B8" classids="66AA364C9B370637" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="D5F7F44BBB7F101A" classroomids="" groupids="48C2C0EC42110C65" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="59F4EC3D5B45FC3B" classids="7F037240B8863DEA" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="49F90760D52B11AF" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="DDD6B04ECE0DE743" classids="7F037240B8863DEA" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="49F90760D52B11AF" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="CFF71F93C82ADA08" classids="0875E18DD8D2F900" subjectid="219BA81894A03E47" periodspercard="3" periodsperweek="3.0" teacherids="49F90760D52B11AF" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="44EE9CBCAA48901C" classids="0875E18DD8D2F900" subjectid="219BA81894A03E47" periodspercard="2" periodsperweek="2.0" teacherids="49F90760D52B11AF" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="BC22894289EF650F" classids="337DCD95DAA92941" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="BF5D5D5F1FF315CB" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="23533FC86D0C4D7F" classids="5602E4C6A516617C" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="1D9860478094642D" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="6BA8236A55A12928" classids="7F037240B8863DEA" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="3A6526BE4EDEF772" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="4250BDC0A53337A9" classids="0875E18DD8D2F900" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="0C63C57101BC56F0" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="4DADE60379184197" classids="83948EF1164221C6" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="895CE0B8B417182B" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="E422A7395199752B" classids="2FD6318BB971060E" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="D40075C314C758FC" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+      <lesson id="35AAAB795EFFBB78" classids="8BD58F9A7EB9F30C" subjectid="B112278BC11AAA84" periodspercard="3" periodsperweek="3.0" teacherids="7E51672DBED4A14B" classroomids="" groupids="3E752D220A06D311" capacity="*" seminargroup="" termsdefid="4D19893E11403FC8" weeksdefid="5EE78F608FD1555A" daysdefid="CE2D0EC443706B79" partner_id=""/>
+   </lessons>
+   <cards options="canadd,export:silent" columns="lessonid,period,days,weeks,terms,classroomids">
+      <card lessonid="2C770ED9C5D66047" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="2C770ED9C5D66047" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="2C770ED9C5D66047" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="E55D4283978AED09" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="E55D4283978AED09" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="E55D4283978AED09" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="E55D4283978AED09" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="DE5CBD97B902379C" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="DE5CBD97B902379C" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="DE5CBD97B902379C" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="DE5CBD97B902379C" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="A52D8A79DA4CA6FA" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="A52D8A79DA4CA6FA" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="A52D8A79DA4CA6FA" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="A52D8A79DA4CA6FA" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="C2C39C4ED8288554" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="C2C39C4ED8288554" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="C2C39C4ED8288554" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="C2C39C4ED8288554" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="8CCA77F4A6446A34" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="8CCA77F4A6446A34" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="8CCA77F4A6446A34" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="8CCA77F4A6446A34" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="B29567538D57F0EB" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="B29567538D57F0EB" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="B29567538D57F0EB" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="B29567538D57F0EB" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="4BB6B4A1255838C7" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="4BB6B4A1255838C7" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="4BB6B4A1255838C7" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="4BB6B4A1255838C7" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="EE131B6F8FCDF79A" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="EE131B6F8FCDF79A" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="EE131B6F8FCDF79A" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="EE131B6F8FCDF79A" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="8742CE00E4D8E2DA" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="8742CE00E4D8E2DA" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="8742CE00E4D8E2DA" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="8742CE00E4D8E2DA" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="19042F1801AA3D19" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="19042F1801AA3D19" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="19042F1801AA3D19" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="19042F1801AA3D19" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="8931BF1460CAE6FF" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="8931BF1460CAE6FF" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="8931BF1460CAE6FF" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="8931BF1460CAE6FF" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="48D25118F902E69F" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="48D25118F902E69F" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="48D25118F902E69F" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="48D25118F902E69F" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="79D033A0EF37C0D9" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="79D033A0EF37C0D9" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="79D033A0EF37C0D9" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="79D033A0EF37C0D9" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="78CC37281647A8E8" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="78CC37281647A8E8" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="78CC37281647A8E8" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="78CC37281647A8E8" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="10A5C866146DECD3" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="10A5C866146DECD3" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="10A5C866146DECD3" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="10A5C866146DECD3" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="E7CF28F6EF25AAB4" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E7CF28F6EF25AAB4" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E7CF28F6EF25AAB4" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="E7CF28F6EF25AAB4" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="46C2725B18E912FF" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="46C2725B18E912FF" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="46C2725B18E912FF" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="46C2725B18E912FF" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="C618ACD5E70BB1EB" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="C618ACD5E70BB1EB" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="C618ACD5E70BB1EB" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="C618ACD5E70BB1EB" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="B7AE13479CAA803D" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="B7AE13479CAA803D" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="B7AE13479CAA803D" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="B7AE13479CAA803D" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="1BD3C16E0CFD1032" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="1BD3C16E0CFD1032" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="1BD3C16E0CFD1032" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="1BD3C16E0CFD1032" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="651E61AFBB22FD92" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="651E61AFBB22FD92" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="651E61AFBB22FD92" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="651E61AFBB22FD92" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="6DA855B44E5AC8AE" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="6DA855B44E5AC8AE" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="6DA855B44E5AC8AE" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="6DA855B44E5AC8AE" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="359662E0430A03D3" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="359662E0430A03D3" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="359662E0430A03D3" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="359662E0430A03D3" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="75D45C33D06C91DD" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="75D45C33D06C91DD" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="75D45C33D06C91DD" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="75D45C33D06C91DD" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="EA204F490C1A1138" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="EA204F490C1A1138" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="EA204F490C1A1138" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="EA204F490C1A1138" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="60C5BB9A203C1CAC" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="60C5BB9A203C1CAC" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="60C5BB9A203C1CAC" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="60C5BB9A203C1CAC" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="433ED5A1CEC484E6" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="433ED5A1CEC484E6" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="433ED5A1CEC484E6" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="FDE32D97DF8F9B5E" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="FDE32D97DF8F9B5E" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="FDE32D97DF8F9B5E" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="6CCFFF8DAA13B4B0" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="6CCFFF8DAA13B4B0" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="6CCFFF8DAA13B4B0" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="10028C56229FF495" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="10028C56229FF495" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="10028C56229FF495" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="899884784EDE61D2" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="899884784EDE61D2" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="899884784EDE61D2" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="5FEF8647BA699032" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="5FEF8647BA699032" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="5FEF8647BA699032" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="7883230CEDEF0D51" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="7883230CEDEF0D51" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="7883230CEDEF0D51" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="450E1AEAAF998B98" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="450E1AEAAF998B98" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="450E1AEAAF998B98" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="1359C59D47E4776E" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="1359C59D47E4776E" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="1359C59D47E4776E" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="BF576909C22D1C57" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="BF576909C22D1C57" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="BF576909C22D1C57" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="4009D098DE256AF2" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="4009D098DE256AF2" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="29B9AF0FB138DCCC" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="29B9AF0FB138DCCC" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="2FF2B62A9E47609D" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="2FF2B62A9E47609D" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="5FC67E8BDFC1BAEA" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="5FC67E8BDFC1BAEA" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="EDE61D6D21D5C5FA" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="EDE61D6D21D5C5FA" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="59EA2095B58E394E" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="59EA2095B58E394E" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="C06B401DAEC94D8A" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="C06B401DAEC94D8A" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="C06B401DAEC94D8A" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="E4293D2C349DA141" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="E4293D2C349DA141" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="E4293D2C349DA141" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="AFD46016BDF64DCC" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="AFD46016BDF64DCC" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="AFD46016BDF64DCC" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="254B27950DDAD735" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="254B27950DDAD735" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="254B27950DDAD735" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="273402C452A13FC7" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="273402C452A13FC7" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="273402C452A13FC7" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="4FA5E1DB8DD6B155" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="4FA5E1DB8DD6B155" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="4FA5E1DB8DD6B155" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="EDA6A5F337018768" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="EDA6A5F337018768" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="B84E0216158A5AA9" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="B84E0216158A5AA9" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="CBE594499B4FDA8D" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="CBE594499B4FDA8D" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="6B698242963935F1" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="6B698242963935F1" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="3CBE07AEBCA68CE8" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="3CBE07AEBCA68CE8" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="CA72B8D19311DF2A" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="CA72B8D19311DF2A" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="0B8B94747610608C" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="0B8B94747610608C" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="0B8B94747610608C" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="0B8B94747610608C" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="0B8B94747610608C" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="0B8B94747610608C" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="56BC988711B2A088" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="56BC988711B2A088" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="56BC988711B2A088" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="56BC988711B2A088" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="56BC988711B2A088" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="56BC988711B2A088" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="CFE37F5D31B03C01" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="CFE37F5D31B03C01" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="CFE37F5D31B03C01" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="CFE37F5D31B03C01" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="CFE37F5D31B03C01" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="CFE37F5D31B03C01" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="070D1C0E58CD9671" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="070D1C0E58CD9671" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="070D1C0E58CD9671" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="070D1C0E58CD9671" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="070D1C0E58CD9671" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="070D1C0E58CD9671" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="A6EEB66F0EC7EB8B" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="A6EEB66F0EC7EB8B" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="A6EEB66F0EC7EB8B" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="A6EEB66F0EC7EB8B" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="A6EEB66F0EC7EB8B" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="A6EEB66F0EC7EB8B" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="DEB5C37D4797675D" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="DEB5C37D4797675D" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="DEB5C37D4797675D" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="DEB5C37D4797675D" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="DEB5C37D4797675D" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="DEB5C37D4797675D" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="3F72BC07A8E7B369" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="3F72BC07A8E7B369" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="3F72BC07A8E7B369" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="3F72BC07A8E7B369" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="3F72BC07A8E7B369" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="3F72BC07A8E7B369" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="59BC82187D38C671" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="59BC82187D38C671" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="59BC82187D38C671" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="59BC82187D38C671" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="59BC82187D38C671" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="59BC82187D38C671" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="863E29C456785E48" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="863E29C456785E48" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="863E29C456785E48" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="863E29C456785E48" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="863E29C456785E48" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="863E29C456785E48" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="D5E97F3A43677AC9" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="D5E97F3A43677AC9" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="D5E97F3A43677AC9" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="D5E97F3A43677AC9" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="D5E97F3A43677AC9" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="D5E97F3A43677AC9" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="7075D22928D7910F" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7075D22928D7910F" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7075D22928D7910F" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7075D22928D7910F" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="7075D22928D7910F" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="7075D22928D7910F" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="039C4A26B94B8E38" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="039C4A26B94B8E38" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="039C4A26B94B8E38" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="039C4A26B94B8E38" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="039C4A26B94B8E38" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="039C4A26B94B8E38" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="DF8110A6C88A462F" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="DF8110A6C88A462F" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7333BA4A918BA1DB" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="7333BA4A918BA1DB" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="F051377AF3932913" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="F051377AF3932913" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="E5B34CAEE366DC7F" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E5B34CAEE366DC7F" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="36A7B8D55614D2BE" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="36A7B8D55614D2BE" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="DD525676239B93E8" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="DD525676239B93E8" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="DD525676239B93E8" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="B195F99C88B5B287" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="B195F99C88B5B287" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="B195F99C88B5B287" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="61ED15EBA7AC5D07" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="61ED15EBA7AC5D07" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="61ED15EBA7AC5D07" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="CB9D2611CFB2388E" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="CB9D2611CFB2388E" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="CB9D2611CFB2388E" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="D0E1F726D1A958E0" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="D0E1F726D1A958E0" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="D0E1F726D1A958E0" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="EDAA4FF399B4F2B8" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="EDAA4FF399B4F2B8" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="3C66C6AF8CF29EE6" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="3C66C6AF8CF29EE6" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="EAF0D09DF92B515C" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="EAF0D09DF92B515C" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="D5F1CAA7AC027D7E" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="D5F1CAA7AC027D7E" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="47B3D69CAD538502" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="47B3D69CAD538502" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="47B3D69CAD538502" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="9AC94A76B4A2DD19" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="9AC94A76B4A2DD19" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="9AC94A76B4A2DD19" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="E5CB63B1E730AF5E" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E5CB63B1E730AF5E" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E5CB63B1E730AF5E" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="A99811E41C19F859" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="A99811E41C19F859" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="A99811E41C19F859" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="7D723483F701D9A7" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="7D723483F701D9A7" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="52C80F51014D6924" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="52C80F51014D6924" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="52C80F51014D6924" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="D63DCB19425AD2BD" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="D63DCB19425AD2BD" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="D63DCB19425AD2BD" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="2B0517AFA2D18DAF" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="2B0517AFA2D18DAF" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="2B0517AFA2D18DAF" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="A5D31F37418758E6" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="A5D31F37418758E6" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="A5D31F37418758E6" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="6F9B99F3B1FDB180" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="6F9B99F3B1FDB180" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="6F9B99F3B1FDB180" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="581E226694F53D0C" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="581E226694F53D0C" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="581E226694F53D0C" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="4D0F76750D2B9945" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="4D0F76750D2B9945" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="4D0F76750D2B9945" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="55D847FC8F19DF23" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="55D847FC8F19DF23" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="55D847FC8F19DF23" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="FCC8BC9C24A72B86" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="FCC8BC9C24A72B86" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="FCC8BC9C24A72B86" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="53484B15CED19559" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="53484B15CED19559" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="53484B15CED19559" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E028EED385F861E9" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="E028EED385F861E9" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="E028EED385F861E9" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="65BBC0AC3D78BA5A" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="65BBC0AC3D78BA5A" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="65BBC0AC3D78BA5A" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="5E6BF0511A11EF06" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="5E6BF0511A11EF06" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="5E6BF0511A11EF06" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="1B3F9FBA3AA79A40" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="1B3F9FBA3AA79A40" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="1B3F9FBA3AA79A40" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="433889442729FF81" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="433889442729FF81" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="433889442729FF81" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="971138BD977A04E1" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="971138BD977A04E1" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="971138BD977A04E1" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="AB61EBC3CADB2B94" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="AB61EBC3CADB2B94" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="AB61EBC3CADB2B94" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="478022E3AFB38CAF" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="478022E3AFB38CAF" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="478022E3AFB38CAF" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="4E682882E6ED6E14" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="4E682882E6ED6E14" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="4E682882E6ED6E14" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="AE29259924B2C8A9" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="AE29259924B2C8A9" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="AE29259924B2C8A9" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="E83F024B866F432A" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E83F024B866F432A" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E83F024B866F432A" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="7D592F0C9AFBF5A4" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7D592F0C9AFBF5A4" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7D592F0C9AFBF5A4" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="92F854D63A11E06D" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="92F854D63A11E06D" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="92F854D63A11E06D" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="A3C5418D645D7FA7" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="A3C5418D645D7FA7" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="A3C5418D645D7FA7" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="DF487E92544FBBF6" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="DF487E92544FBBF6" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="DF487E92544FBBF6" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="F74FD06FCC81E583" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="F74FD06FCC81E583" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="F74FD06FCC81E583" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="6F9087FB2477495E" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="6F9087FB2477495E" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="6F9087FB2477495E" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="3FFD9E27DE0DAE7F" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="3FFD9E27DE0DAE7F" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="3FFD9E27DE0DAE7F" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="2805179589519FED" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="2805179589519FED" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="2805179589519FED" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E7DD438C661AB459" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="E7DD438C661AB459" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="E7DD438C661AB459" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="7472125D936C0AEE" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7472125D936C0AEE" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7472125D936C0AEE" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="BDCCB8CC89DBDBA4" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="BDCCB8CC89DBDBA4" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="8275AF44B4D47017" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="8275AF44B4D47017" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="8275AF44B4D47017" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E4FB3690B0AF5370" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="E4FB3690B0AF5370" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="E4FB3690B0AF5370" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7A6EFBE2A46BD4E1" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7A6EFBE2A46BD4E1" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="7A6EFBE2A46BD4E1" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="EA6E9E646BF4CAED" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="EA6E9E646BF4CAED" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="EA6E9E646BF4CAED" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="2EB55398573DE2A0" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="2EB55398573DE2A0" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="2EB55398573DE2A0" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="61F480C434294D3B" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="61F480C434294D3B" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="61F480C434294D3B" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E08A9E82C7EC98C0" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E08A9E82C7EC98C0" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E08A9E82C7EC98C0" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="A823392BB284CF5A" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="A823392BB284CF5A" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="A823392BB284CF5A" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="44D7411DB15EC166" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="44D7411DB15EC166" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="44D7411DB15EC166" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="677CC1ABC9E389BC" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="3A639235EA8B3B73" classroomids="" period="7" weeks="1" terms="1" days="000100"/>
+      <card lessonid="0E0BB4425C4900B0" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="56F2903F555FE4F0" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="F28B0F9C5B765079" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="970D1838198A8559" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="50C462F261C5BA60" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="1F8C09E43504611E" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="98F7C8BD5C962B2A" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="0F9739BB7D71672D" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E4439E945E08F307" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="4157210714B21EFC" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+      <card lessonid="FA7DD0AADC22C08E" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="DFA5A3DBF03C3D5B" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="DFA5A3DBF03C3D5B" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="DFA5A3DBF03C3D5B" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="34C02DD017A99844" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="34C02DD017A99844" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="34C02DD017A99844" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="34C02DD017A99844" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="34C02DD017A99844" classroomids="" period="4" weeks="1" terms="1" days="010000"/>
+      <card lessonid="34C02DD017A99844" classroomids="" period="5" weeks="1" terms="1" days="010000"/>
+      <card lessonid="257D6FE0BA9CDE98" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="257D6FE0BA9CDE98" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="257D6FE0BA9CDE98" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="AC56BF6706880404" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="AC56BF6706880404" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="AC56BF6706880404" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E944387950EB5A1D" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="E944387950EB5A1D" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="E944387950EB5A1D" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="035635F777126A28" classroomids="" period="1" weeks="1" terms="1" days="001000"/>
+      <card lessonid="035635F777126A28" classroomids="" period="2" weeks="1" terms="1" days="001000"/>
+      <card lessonid="035635F777126A28" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="8770C7BF0698205C" classroomids="" period="2" weeks="1" terms="1" days="000001"/>
+      <card lessonid="8770C7BF0698205C" classroomids="" period="3" weeks="1" terms="1" days="000001"/>
+      <card lessonid="8770C7BF0698205C" classroomids="" period="4" weeks="1" terms="1" days="000001"/>
+      <card lessonid="828C0ACC02DAA0F9" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="828C0ACC02DAA0F9" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="828C0ACC02DAA0F9" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="EB540CE385A22A9B" classroomids="" period="2" weeks="1" terms="1" days="100000"/>
+      <card lessonid="EB540CE385A22A9B" classroomids="" period="3" weeks="1" terms="1" days="100000"/>
+      <card lessonid="EB540CE385A22A9B" classroomids="" period="4" weeks="1" terms="1" days="100000"/>
+      <card lessonid="EE28DF77CA21B46B" classroomids="" period="3" weeks="1" terms="1" days="001000"/>
+      <card lessonid="EE28DF77CA21B46B" classroomids="" period="4" weeks="1" terms="1" days="001000"/>
+      <card lessonid="EE28DF77CA21B46B" classroomids="" period="5" weeks="1" terms="1" days="001000"/>
+      <card lessonid="318ACB82E25934AA" classroomids="" period="1" weeks="1" terms="1" days="000010"/>
+      <card lessonid="318ACB82E25934AA" classroomids="" period="2" weeks="1" terms="1" days="000010"/>
+      <card lessonid="318ACB82E25934AA" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="84595F6FF1C67810" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="84595F6FF1C67810" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="84595F6FF1C67810" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="5E4D68DDB509A8B8" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="5E4D68DDB509A8B8" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="59F4EC3D5B45FC3B" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="59F4EC3D5B45FC3B" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="59F4EC3D5B45FC3B" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="DDD6B04ECE0DE743" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="DDD6B04ECE0DE743" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="CFF71F93C82ADA08" classroomids="" period="1" weeks="1" terms="1" days="010000"/>
+      <card lessonid="CFF71F93C82ADA08" classroomids="" period="2" weeks="1" terms="1" days="010000"/>
+      <card lessonid="CFF71F93C82ADA08" classroomids="" period="3" weeks="1" terms="1" days="010000"/>
+      <card lessonid="44EE9CBCAA48901C" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="44EE9CBCAA48901C" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="BC22894289EF650F" classroomids="" period="1" weeks="1" terms="1" days="000100"/>
+      <card lessonid="BC22894289EF650F" classroomids="" period="2" weeks="1" terms="1" days="000100"/>
+      <card lessonid="BC22894289EF650F" classroomids="" period="3" weeks="1" terms="1" days="000100"/>
+      <card lessonid="23533FC86D0C4D7F" classroomids="" period="5" weeks="1" terms="1" days="000001"/>
+      <card lessonid="23533FC86D0C4D7F" classroomids="" period="6" weeks="1" terms="1" days="000001"/>
+      <card lessonid="23533FC86D0C4D7F" classroomids="" period="7" weeks="1" terms="1" days="000001"/>
+      <card lessonid="6BA8236A55A12928" classroomids="" period="4" weeks="1" terms="1" days="000100"/>
+      <card lessonid="6BA8236A55A12928" classroomids="" period="5" weeks="1" terms="1" days="000100"/>
+      <card lessonid="6BA8236A55A12928" classroomids="" period="6" weeks="1" terms="1" days="000100"/>
+      <card lessonid="4250BDC0A53337A9" classroomids="" period="6" weeks="1" terms="1" days="010000"/>
+      <card lessonid="4250BDC0A53337A9" classroomids="" period="7" weeks="1" terms="1" days="010000"/>
+      <card lessonid="4250BDC0A53337A9" classroomids="" period="8" weeks="1" terms="1" days="010000"/>
+      <card lessonid="4DADE60379184197" classroomids="" period="5" weeks="1" terms="1" days="100000"/>
+      <card lessonid="4DADE60379184197" classroomids="" period="6" weeks="1" terms="1" days="100000"/>
+      <card lessonid="4DADE60379184197" classroomids="" period="7" weeks="1" terms="1" days="100000"/>
+      <card lessonid="E422A7395199752B" classroomids="" period="3" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E422A7395199752B" classroomids="" period="4" weeks="1" terms="1" days="000010"/>
+      <card lessonid="E422A7395199752B" classroomids="" period="5" weeks="1" terms="1" days="000010"/>
+      <card lessonid="35AAAB795EFFBB78" classroomids="" period="6" weeks="1" terms="1" days="001000"/>
+      <card lessonid="35AAAB795EFFBB78" classroomids="" period="7" weeks="1" terms="1" days="001000"/>
+      <card lessonid="35AAAB795EFFBB78" classroomids="" period="8" weeks="1" terms="1" days="001000"/>
+   </cards>
+   <classroomsupervisions options="canadd,export:silent" columns="classroomid,teacherid,day,week,term,period,break"/>
+</timetable>

@@ -1,0 +1,213 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net: default deny all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Primitive helpers
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidUserProfile(data) {
+      return data is map
+        && data.keys().hasAll(['uid', 'email', 'displayName', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'createdAt', 'updatedAt'])
+        && data.uid is string
+        && data.uid == request.auth.uid
+        && isValidId(data.uid)
+        && data.email is string
+        && data.email.size() >= 3
+        && data.email.size() <= 200
+        && data.displayName is string
+        && data.displayName.size() <= 120
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidKopConfig(kop) {
+      return kop is map
+        && kop.keys().hasAll([
+          'line1', 'line2', 'line3', 'line4',
+          'titleText', 'subtitleText', 'logoDataUrl',
+          'showLogo', 'paperOrientation', 'pageMode'
+        ])
+        && kop.keys().hasOnly([
+          'line1', 'line2', 'line3', 'line4',
+          'titleText', 'subtitleText', 'logoDataUrl',
+          'kabupatenLogoDataUrl',
+          'showLogo', 'paperOrientation', 'pageMode'
+        ])
+        && kop.line1 is string && kop.line1.size() <= 140
+        && kop.line2 is string && kop.line2.size() <= 140
+        && kop.line3 is string && kop.line3.size() <= 160
+        && kop.line4 is string && kop.line4.size() <= 200
+        && kop.titleText is string && kop.titleText.size() <= 160
+        && kop.subtitleText is string && kop.subtitleText.size() <= 160
+        && kop.logoDataUrl is string && kop.logoDataUrl.size() <= 150000
+        && (!('kabupatenLogoDataUrl' in kop) || (kop.kabupatenLogoDataUrl is string && kop.kabupatenLogoDataUrl.size() <= 150000))
+        && kop.showLogo is bool
+        && kop.paperOrientation in ['landscape', 'portrait']
+        && kop.pageMode in ['single', 'split'];
+    }
+
+    function isValidPrincipalConfig(p) {
+      return p is map
+        && p.keys().hasAll(['city', 'dateText', 'roleLabel', 'name', 'nip'])
+        && p.keys().hasOnly(['city', 'dateText', 'roleLabel', 'name', 'nip'])
+        && p.city is string && p.city.size() <= 80
+        && p.dateText is string && p.dateText.size() <= 80
+        && p.roleLabel is string && p.roleLabel.size() <= 80
+        && p.name is string && p.name.size() <= 120
+        && p.nip is string && p.nip.size() <= 60;
+    }
+
+    function isValidTimeConfig(t) {
+      return t is map
+        && t.keys().hasAll([
+          'useDifferentFridaySchedule',
+          'regularPeriods',
+          'fridayPeriods',
+          'regularBreaks',
+          'fridayBreaks',
+          'cellDisplayMode',
+          'colorBy'
+        ])
+        && t.keys().hasOnly([
+          'useDifferentFridaySchedule',
+          'regularPeriods',
+          'fridayPeriods',
+          'regularBreaks',
+          'fridayBreaks',
+          'dailyActivities',
+          'cellDisplayMode',
+          'colorBy'
+        ])
+        && t.useDifferentFridaySchedule is bool
+        && t.regularPeriods is list && t.regularPeriods.size() <= 20
+        && (t.regularPeriods.size() == 0 || t.regularPeriods[0] is map)
+        && t.fridayPeriods is list && t.fridayPeriods.size() <= 20
+        && (t.fridayPeriods.size() == 0 || t.fridayPeriods[0] is map)
+        && t.regularBreaks is list && t.regularBreaks.size() <= 10
+        && (t.regularBreaks.size() == 0 || t.regularBreaks[0] is map)
+        && t.fridayBreaks is list && t.fridayBreaks.size() <= 10
+        && (t.fridayBreaks.size() == 0 || t.fridayBreaks[0] is map)
+        && (!('dailyActivities' in t) || (t.dailyActivities is list && t.dailyActivities.size() <= 30 && (t.dailyActivities.size() == 0 || t.dailyActivities[0] is map)))
+        && t.cellDisplayMode in ['code', 'code_subject', 'full']
+        && t.colorBy in ['subject', 'teacher'];
+    }
+
+    function isValidScheduleProject(data) {
+      return data is map
+        && data.keys().hasAll([
+          'ownerId', 'title', 'sourceFileName',
+          'kopConfig', 'principalConfig', 'timeConfig',
+          'subjects', 'teachers', 'classes', 'lessons', 'cards', 'piketList',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'title', 'sourceFileName',
+          'kopConfig', 'principalConfig', 'timeConfig',
+          'subjects', 'teachers', 'classes', 'lessons', 'cards', 'piketList',
+          'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string
+        && data.ownerId == request.auth.uid
+        && isValidId(data.ownerId)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 120
+        && data.sourceFileName is string && data.sourceFileName.size() <= 160
+        && isValidKopConfig(data.kopConfig)
+        && isValidPrincipalConfig(data.principalConfig)
+        && isValidTimeConfig(data.timeConfig)
+        && data.subjects is list && data.subjects.size() <= 80
+        && (data.subjects.size() == 0 || data.subjects[0] is map)
+        && data.teachers is list && data.teachers.size() <= 150
+        && (data.teachers.size() == 0 || data.teachers[0] is map)
+        && data.classes is list && data.classes.size() <= 60
+        && (data.classes.size() == 0 || data.classes[0] is map)
+        && data.lessons is list && data.lessons.size() <= 500
+        && (data.lessons.size() == 0 || data.lessons[0] is map)
+        && data.cards is list && data.cards.size() <= 1500
+        && (data.cards.size() == 0 || data.cards[0] is map)
+        && data.piketList is list && data.piketList.size() <= 14
+        && (data.piketList.size() == 0 || data.piketList[0] is map)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Users collection (strict PII isolation)
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow list: if false;
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserProfile(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'displayName', 'updatedAt']);
+      allow delete: if false;
+    }
+
+    // Schedules collection (owner-scoped F4 schedule projects)
+    match /schedules/{scheduleId} {
+      allow get: if isSignedIn()
+        && isValidId(scheduleId)
+        && (resource == null || existing().ownerId == request.auth.uid);
+
+      allow list: if isSignedIn()
+        && existing().ownerId == request.auth.uid;
+
+      allow create: if isVerifiedUser()
+        && isValidId(scheduleId)
+        && isValidScheduleProject(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(scheduleId)
+        && existing().ownerId == request.auth.uid
+        && isValidScheduleProject(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'sourceFileName', 'kopConfig', 'principalConfig',
+            'timeConfig', 'subjects', 'teachers', 'classes',
+            'lessons', 'cards', 'piketList', 'updatedAt'
+          ])
+        );
+
+      allow delete: if isVerifiedUser()
+        && isValidId(scheduleId)
+        && existing().ownerId == request.auth.uid;
+    }
+  }
+}

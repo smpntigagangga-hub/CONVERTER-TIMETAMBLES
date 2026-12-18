@@ -1,0 +1,6 @@
+{
+  "name": "SiJadwal F4 — Studio Jadwal Pelajaran Siap Cetak",
+  "description": "Aplikasi modern pengubah file XML aSc Timetables menjadi jadwal pelajaran sekolah siap cetak ukuran F4 fullcolor dengan pengatur jam istirahat, kop surat, guru piket, dan penyimpanan cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
