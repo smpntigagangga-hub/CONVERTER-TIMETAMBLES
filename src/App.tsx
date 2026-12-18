@@ -29,7 +29,7 @@ import { CloudProjectsDrawer } from './components/CloudProjectsDrawer';
 
 type StudioTab = 'preview' | 'breaks' | 'teachers' | 'piket' | 'kop';
 
-const SAMPLE_XML_PATH = '/assets/aistudio/jadwal_genap_966741bd.xml';
+const SAMPLE_XML_PATH = `${import.meta.env.BASE_URL}assets/aistudio/jadwal_genap_966741bd.xml`;
 const MARGIN_STORAGE_KEY = 'sijadwal_f4_margins_v1';
 const DEFAULT_MARGINS: PrintMargins = { top: 6, right: 6, bottom: 6, left: 6 };
 
